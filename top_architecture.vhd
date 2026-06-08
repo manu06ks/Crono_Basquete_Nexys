@@ -2,50 +2,113 @@ library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 use IEEE.STD_LOGIC_ARITH.ALL;
 use IEEE.STD_LOGIC_UNSIGNED.ALL;
-use work.rom.ALL;
+use work.rom.ALL; 
 
 entity cron_dec is
-generic ( CLOCK_FREQ : integer := 50_000_000 );
-port(
-	ucf_clock           : IN  STD_LOGIC;
-    ucf_reset           : IN  STD_LOGIC;
-	ucf_carga           : IN  STD_LOGIC;
-    ucf_modo_novoQuarto : IN  STD_LOGIC;
-    ucf_para_continua   : IN  STD_LOGIC;
-	ucf_SW_QT           : IN  STD_LOGIC_VECTOR (1 downto 0);
-    ucf_SW_MIN          : IN  STD_LOGIC_VECTOR (3 downto 0);
-    ucf_SW_SEG          : IN  STD_LOGIC_VECTOR (1 downto 0);
-    ucf_LD_MIN          : OUT STD_LOGIC_VECTOR (3 downto 0);
-    ucf_LD_QT           : OUT STD_LOGIC_VECTOR (3 downto 0);
-	ucf_dec_ddp         : OUT STD_LOGIC_VECTOR (7 downto 0);
-	ucf_an              : OUT STD_LOGIC_VECTOR (3 downto 0)
-	);
+    generic ( CLOCK_FREQ : integer := 50_000_000 );
+    port(
+        ucf_clock           : IN  STD_LOGIC;
+        ucf_reset           : IN  STD_LOGIC;
+        ucf_carga           : IN  STD_LOGIC;
+        ucf_modo_novoQuarto : IN  STD_LOGIC;
+        ucf_para_continua   : IN  STD_LOGIC;
+        ucf_SW_QT           : IN  STD_LOGIC_VECTOR (1 downto 0);
+        ucf_SW_MIN          : IN  STD_LOGIC_VECTOR (3 downto 0);
+        ucf_SW_SEG          : IN  STD_LOGIC_VECTOR (1 downto 0);
+        ucf_LD_MIN          : OUT STD_LOGIC_VECTOR (3 downto 0);
+        ucf_LD_QT           : OUT STD_LOGIC_VECTOR (3 downto 0);
+        ucf_dec_ddp         : OUT STD_LOGIC_VECTOR (7 downto 0);
+        ucf_an              : OUT STD_LOGIC_VECTOR (3 downto 0)
+    );
 end cron_dec;
 
 architecture cron_dec of cron_dec is
-    signal minutos_BCD  : STD_LOGIC_VECTOR(7 downto 0);
-    signal segundos_BCD : STD_LOGIC_VECTOR(7 downto 0);
-    signal s_d3         : STD_LOGIC_VECTOR (5 downto 0);
-    signal s_d2         : STD_LOGIC_VECTOR (5 downto 0);
-    signal s_d1         : STD_LOGIC_VECTOR (5 downto 0);
-    signal s_d0         : STD_LOGIC_VECTOR (5 downto 0);
-    signal dec_minutos  : INTEGER RANGE 99 downto 0; 
-    signal dec_segundos : INTEGER RANGE 59 downto 0; 
-begin
-        
-    reader: entity work.cronometro 
-		  generic map ( CLOCK_FREQ => CLOCK_FREQ )
+    
+    -- Sinais para receber os botões "limpos" pelo Debounce
+    signal deb_carga           : STD_LOGIC;
+    signal deb_modo_novoQuarto : STD_LOGIC;
+    signal deb_para_continua   : STD_LOGIC;
+
+    -- Sinais de saída do Cronômetro (Cérebro)
+    signal out_quarto     : INTEGER RANGE 4 DOWNTO 1;
+    signal out_minutos    : INTEGER RANGE 99 DOWNTO 0; 
+    signal out_segundos   : INTEGER RANGE 59 DOWNTO 0;
+    signal out_centesimos : INTEGER RANGE 99 DOWNTO 0;
+
+    -- Sinais de conversão BCD para o Display
+    signal segundos_BCD   : STD_LOGIC_VECTOR(7 downto 0);
+    signal centesimos_BCD : STD_LOGIC_VECTOR(7 downto 0);
+    
+    -- Barramentos fatiados para o Driver do Display
+    signal s_d3, s_d2, s_d1, s_d0 : STD_LOGIC_VECTOR (5 downto 0);
+
+begin 
+    deb_inst_carga: entity work.Debounce
+        generic map (DIVISION_RATE => 4)
         port map (
-             entrada(7)          => '0',
-             entrada(6 downto 0) => ucf_A,
-             min_saida           => dec_minutos,
-             seg_saida           => dec_segundos,
-             cron_carga          => ucf_carga,
-             cron_conta          => ucf_conta,
+            clock  => ucf_clock,
+            reset  => ucf_reset,
+            key    => ucf_carga,
+            debkey => deb_carga
+        );
+
+    deb_inst_modo: entity work.Debounce
+        generic map (DIVISION_RATE => 4)
+        port map (
+            clock  => ucf_clock,
+            reset  => ucf_reset,
+            key    => ucf_modo_novoQuarto,
+            debkey => deb_modo_novoQuarto
+        );
+
+    deb_inst_para: entity work.Debounce
+        generic map (DIVISION_RATE => 4) 
+        port map (
+            clock  => ucf_clock,
+            reset  => ucf_reset,
+            key    => ucf_para_continua,
+            debkey => deb_para_continua
+        );
+
+   
+    reader: entity work.cronometro 
+        generic map ( CLOCK_FREQ => CLOCK_FREQ )
+        port map (
              cron_clock          => ucf_clock,
              cron_reset          => ucf_reset,
-             cron_stop           => ucf_stop
+             ucf_carga           => deb_carga,           -- Recebe o botão limpo
+             ucf_modo_novoQuarto => deb_modo_novoQuarto, -- Recebe o botão limpo
+             ucf_para_continua   => deb_para_continua,   -- Recebe o botão limpo
+             ucf_SW_QT           => ucf_SW_QT,
+             ucf_SW_MIN          => ucf_SW_MIN,
+             ucf_SW_SEG          => ucf_SW_SEG,
+             cron_stop           => open, -- Ignoramos o stop isolado, pois os LEDs de tempo apagam no zero
+             quarto_saida        => out_quarto,
+             min_saida           => out_minutos,
+             seg_saida           => out_segundos,
+             cent_saida          => out_centesimos
         );
+
+    -- Conversão de Inteiro para Vetor Binário para os Minutos
+    ucf_LD_MIN <= conv_std_logic_vector(out_minutos, 4);
+
+    -- "One-Hot Encoding" para indicar os Quartos
+    with out_quarto select
+        ucf_LD_QT <= "0001" when 1, -- Q1: LED 0 aceso
+                     "0010" when 2, -- Q2: LED 1 aceso
+                     "0100" when 3, -- Q3: LED 2 aceso
+                     "1000" when 4, -- Q4: LED 3 aceso
+                     "0000" when others;
+
+    -- A ROM converte Segundos e Centésimos
+    segundos_BCD   <= conv_to_BCD(out_segundos);
+    centesimos_BCD <= conv_to_BCD(out_centesimos);
+
+    -- Formatação para o driver: '1' (Enable) & Valor BCD & '1' (Ponto Desligado) / '0' (Ponto Ligado)
+    s_d3 <= '1' & segundos_BCD(7 downto 4)   & '1'; -- Dezena dos Segundos
+    s_d2 <= '1' & segundos_BCD(3 downto 0)   & '0'; -- Unidade dos Segundos (Ponto DECIMAL LIGADO)
+    s_d1 <= '1' & centesimos_BCD(7 downto 4) & '1'; -- Dezena dos Centésimos
+    s_d0 <= '1' & centesimos_BCD(3 downto 0) & '1'; -- Unidade dos Centésimos
 
     display_driver : entity work.dspl_drv 
         port map(
@@ -59,13 +122,4 @@ begin
             dsp_reset   => ucf_reset
         );
     
-    minutos_BCD  <= conv_to_BCD(dec_minutos);
-    segundos_BCD <= conv_to_BCD(dec_segundos);
-
-    s_d0 <= '1' & segundos_BCD(3 downto 0) & '1';
-    s_d1 <= '1' & segundos_BCD(7 downto 4) & '1';
-    s_d2 <= '1' & minutos_BCD(3 downto 0)  & '1';
-    s_d3 <= '1' & minutos_BCD(7 downto 4)  & '1';
-    
 end cron_dec;
-

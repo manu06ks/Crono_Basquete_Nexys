@@ -1,0 +1,9 @@
+PH rom NULL /home/ise/HDL/Crono_Basquete_Nexys/rom.vhd sub00/vhpl00 1780954369
+AR cron_dec cron_dec /home/ise/HDL/Crono_Basquete_Nexys/top_architecture.vhd sub00/vhpl08 1780954377
+EN debounce NULL /home/ise/HDL/Crono_Basquete_Nexys/debounce.vhd sub00/vhpl01 1780954370
+AR cronometro cronometro /home/ise/HDL/Crono_Basquete_Nexys/cron_basq.vhd sub00/vhpl04 1780954373
+EN cronometro NULL /home/ise/HDL/Crono_Basquete_Nexys/cron_basq.vhd sub00/vhpl03 1780954372
+AR debounce debounce /home/ise/HDL/Crono_Basquete_Nexys/debounce.vhd sub00/vhpl02 1780954371
+AR dspl_drv dspl_drv /home/ise/HDL/Crono_Basquete_Nexys/dspl_drv.vhd sub00/vhpl06 1780954375
+EN dspl_drv NULL /home/ise/HDL/Crono_Basquete_Nexys/dspl_drv.vhd sub00/vhpl05 1780954374
+EN cron_dec NULL /home/ise/HDL/Crono_Basquete_Nexys/top_architecture.vhd sub00/vhpl07 1780954376
