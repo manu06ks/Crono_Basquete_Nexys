@@ -43,10 +43,8 @@
     <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_UNROUTES" xil_pn:name="cron_dec.unroutes" xil_pn:subbranch="Par"/>
     <file xil_pn:fileType="FILE_XPI" xil_pn:name="cron_dec.xpi"/>
     <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_XST" xil_pn:name="cron_dec.xst"/>
-    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="cron_dec_beh.prj"/>
     <file xil_pn:fileType="FILE_NCD" xil_pn:name="cron_dec_guide.ncd" xil_pn:origination="imported"/>
     <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_ISIM_EXE" xil_pn:name="cron_dec_isim_beh.exe"/>
-    <file xil_pn:fileType="FILE_ISIM_MISC" xil_pn:name="cron_dec_isim_beh.wdb"/>
     <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_MAP_REPORT" xil_pn:name="cron_dec_map.map" xil_pn:subbranch="Map"/>
     <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_MAP_REPORT" xil_pn:name="cron_dec_map.mrp" xil_pn:subbranch="Map"/>
     <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_NCD" xil_pn:name="cron_dec_map.ncd" xil_pn:subbranch="Map"/>
@@ -66,6 +64,10 @@
     <file xil_pn:fileType="FILE_DIRECTORY" xil_pn:name="isim"/>
     <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_CMD" xil_pn:name="isim.cmd"/>
     <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_LOG" xil_pn:name="isim.log"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="tb_cron_basq_beh.prj"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_ISIM_EXE" xil_pn:name="tb_cron_basq_isim_beh.exe"/>
+    <file xil_pn:fileType="FILE_ISIM_MISC" xil_pn:name="tb_cron_basq_isim_beh.wdb"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="tb_cron_basq_stx_beh.prj"/>
     <file xil_pn:fileType="FILE_FITTER_REPORT" xil_pn:name="webtalk_pn.xml"/>
     <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_INI" xil_pn:name="xilinxsim.ini"/>
     <file xil_pn:fileType="FILE_DIRECTORY" xil_pn:name="xlnx_auto_0_xdb"/>
@@ -76,7 +78,7 @@
     <transform xil_pn:end_ts="1780954403" xil_pn:name="TRAN_copyInitialToAbstractSimulation" xil_pn:start_ts="1780954403">
       <status xil_pn:value="SuccessfullyRun"/>
     </transform>
-    <transform xil_pn:end_ts="1780954403" xil_pn:in_ck="-9221042797398677179" xil_pn:name="TRAN_copyAbstractToPostAbstractSimulation" xil_pn:start_ts="1780954403">
+    <transform xil_pn:end_ts="1780961006" xil_pn:in_ck="8359035616811677756" xil_pn:name="TRAN_copyAbstractToPostAbstractSimulation" xil_pn:start_ts="1780961006">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
       <outfile xil_pn:name="../cron_basq.vhd"/>
@@ -84,12 +86,13 @@
       <outfile xil_pn:name="../dspl_drv.vhd"/>
       <outfile xil_pn:name="../rom.vhd"/>
       <outfile xil_pn:name="../top_architecture.vhd"/>
+      <outfile xil_pn:name="cron_tb.vhd"/>
     </transform>
-    <transform xil_pn:end_ts="1780954406" xil_pn:name="TRAN_xawsToSimhdl" xil_pn:prop_ck="-3752122098744395712" xil_pn:start_ts="1780954406">
+    <transform xil_pn:end_ts="1780959901" xil_pn:name="TRAN_xawsToSimhdl" xil_pn:prop_ck="-4241776144673018045" xil_pn:start_ts="1780959901">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
     </transform>
-    <transform xil_pn:end_ts="1780954406" xil_pn:name="TRAN_schematicsToHdlSim" xil_pn:prop_ck="4923119884178515704" xil_pn:start_ts="1780954406">
+    <transform xil_pn:end_ts="1780959901" xil_pn:name="TRAN_schematicsToHdlSim" xil_pn:prop_ck="-5557572403911818245" xil_pn:start_ts="1780959901">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
     </transform>
@@ -97,7 +100,7 @@
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
     </transform>
-    <transform xil_pn:end_ts="1780954406" xil_pn:in_ck="-9221042797398677179" xil_pn:name="TRAN_copyPostAbstractToPreSimulation" xil_pn:start_ts="1780954406">
+    <transform xil_pn:end_ts="1780961006" xil_pn:in_ck="8359035616811677756" xil_pn:name="TRAN_copyPostAbstractToPreSimulation" xil_pn:start_ts="1780961006">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
       <outfile xil_pn:name="../cron_basq.vhd"/>
@@ -105,22 +108,28 @@
       <outfile xil_pn:name="../dspl_drv.vhd"/>
       <outfile xil_pn:name="../rom.vhd"/>
       <outfile xil_pn:name="../top_architecture.vhd"/>
+      <outfile xil_pn:name="cron_tb.vhd"/>
     </transform>
-    <transform xil_pn:end_ts="1780954409" xil_pn:in_ck="-9221042797398677179" xil_pn:name="TRAN_ISimulateBehavioralModelRunFuse" xil_pn:prop_ck="-4637618229515695792" xil_pn:start_ts="1780954406">
+    <transform xil_pn:end_ts="1780961010" xil_pn:in_ck="8359035616811677756" xil_pn:name="TRAN_ISimulateBehavioralModelRunFuse" xil_pn:prop_ck="-8391595666233409693" xil_pn:start_ts="1780961006">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
-      <outfile xil_pn:name="cron_dec_beh.prj"/>
-      <outfile xil_pn:name="cron_dec_isim_beh.exe"/>
+      <status xil_pn:value="OutOfDateForOutputs"/>
+      <status xil_pn:value="OutputChanged"/>
       <outfile xil_pn:name="fuse.log"/>
       <outfile xil_pn:name="isim"/>
+      <outfile xil_pn:name="isim.log"/>
+      <outfile xil_pn:name="tb_cron_basq_beh.prj"/>
+      <outfile xil_pn:name="tb_cron_basq_isim_beh.exe"/>
       <outfile xil_pn:name="xilinxsim.ini"/>
     </transform>
-    <transform xil_pn:end_ts="1780954410" xil_pn:in_ck="118981682088042540" xil_pn:name="TRAN_ISimulateBehavioralModel" xil_pn:prop_ck="-2434562973811791235" xil_pn:start_ts="1780954409">
+    <transform xil_pn:end_ts="1780961010" xil_pn:in_ck="-8267760753299913144" xil_pn:name="TRAN_ISimulateBehavioralModel" xil_pn:prop_ck="-2412293986915311312" xil_pn:start_ts="1780961010">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
-      <outfile xil_pn:name="cron_dec_isim_beh.wdb"/>
+      <status xil_pn:value="OutOfDateForOutputs"/>
+      <status xil_pn:value="OutputChanged"/>
       <outfile xil_pn:name="isim.cmd"/>
       <outfile xil_pn:name="isim.log"/>
+      <outfile xil_pn:name="tb_cron_basq_isim_beh.wdb"/>
     </transform>
     <transform xil_pn:end_ts="1780954365" xil_pn:name="TRAN_copyInitialToXSTAbstractSynthesis" xil_pn:start_ts="1780954365">
       <status xil_pn:value="SuccessfullyRun"/>
