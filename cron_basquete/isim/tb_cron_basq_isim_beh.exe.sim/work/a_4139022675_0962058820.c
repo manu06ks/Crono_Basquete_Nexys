@@ -21,7 +21,7 @@
 #include <malloc.h>
 #define alloca _alloca
 #endif
-static const char *ng0 = "/home/ise/HDL/Crono_Basquete_Nexys/top_architecture.vhd";
+static const char *ng0 = "/home/ise/HDL/Crono_Basquete_Nexys/cron_basquete/top_architecture.vhd";
 extern char *IEEE_P_3499444699;
 extern char *WORK_P_2220189930;
 extern char *IEEE_P_2592010699;
@@ -115,7 +115,7 @@ LAB12:    if (t4 == 4)
 
 LAB13:
 LAB9:    xsi_set_current_line(97, ng0);
-    t2 = (t0 + 13988);
+    t2 = (t0 + 14564);
     t5 = (t0 + 8456);
     t6 = (t5 + 56U);
     t7 = *((char **)t6);
@@ -132,7 +132,7 @@ LAB17:    t2 = (t0 + 8216);
 
 LAB1:    return;
 LAB5:    xsi_set_current_line(97, ng0);
-    t2 = (t0 + 13972);
+    t2 = (t0 + 14548);
     t6 = (t0 + 8456);
     t7 = (t6 + 56U);
     t8 = *((char **)t7);
@@ -143,7 +143,7 @@ LAB5:    xsi_set_current_line(97, ng0);
     goto LAB4;
 
 LAB6:    xsi_set_current_line(97, ng0);
-    t2 = (t0 + 13976);
+    t2 = (t0 + 14552);
     t5 = (t0 + 8456);
     t6 = (t5 + 56U);
     t7 = *((char **)t6);
@@ -154,7 +154,7 @@ LAB6:    xsi_set_current_line(97, ng0);
     goto LAB4;
 
 LAB7:    xsi_set_current_line(97, ng0);
-    t2 = (t0 + 13980);
+    t2 = (t0 + 14556);
     t5 = (t0 + 8456);
     t6 = (t5 + 56U);
     t7 = *((char **)t6);
@@ -165,7 +165,7 @@ LAB7:    xsi_set_current_line(97, ng0);
     goto LAB4;
 
 LAB8:    xsi_set_current_line(97, ng0);
-    t2 = (t0 + 13984);
+    t2 = (t0 + 14560);
     t5 = (t0 + 8456);
     t6 = (t5 + 56U);
     t7 = *((char **)t6);

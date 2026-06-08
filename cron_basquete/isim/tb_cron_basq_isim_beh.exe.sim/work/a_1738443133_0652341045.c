@@ -21,7 +21,7 @@
 #include <malloc.h>
 #define alloca _alloca
 #endif
-static const char *ng0 = "/home/ise/HDL/Crono_Basquete_Nexys/cron_basq.vhd";
+static const char *ng0 = "/home/ise/HDL/Crono_Basquete_Nexys/cron_basquete/cron_basq.vhd";
 extern char *IEEE_P_2592010699;
 extern char *IEEE_P_3620187407;
 
@@ -483,7 +483,7 @@ LAB26:    goto LAB3;
 LAB10:    xsi_set_current_line(110, ng0);
     t2 = (t0 + 1832U);
     t7 = *((char **)t2);
-    t2 = (t0 + 12992U);
+    t2 = (t0 + 13456U);
     t13 = ieee_p_3620187407_sub_5109402382352621412_3965413181(IEEE_P_3620187407, t7, t2);
     t8 = (t0 + 8168);
     t14 = (t8 + 56U);
@@ -495,7 +495,7 @@ LAB10:    xsi_set_current_line(110, ng0);
     xsi_set_current_line(111, ng0);
     t1 = (t0 + 1992U);
     t2 = *((char **)t1);
-    t1 = (t0 + 13008U);
+    t1 = (t0 + 13472U);
     t13 = ieee_p_3620187407_sub_5109402382352621412_3965413181(IEEE_P_3620187407, t2, t1);
     t5 = (t0 + 8488);
     t6 = (t5 + 56U);
@@ -507,7 +507,7 @@ LAB10:    xsi_set_current_line(110, ng0);
     xsi_set_current_line(112, ng0);
     t1 = (t0 + 2152U);
     t2 = *((char **)t1);
-    t1 = (t0 + 13024U);
+    t1 = (t0 + 13488U);
     t13 = ieee_p_3620187407_sub_5109402382352621412_3965413181(IEEE_P_3620187407, t2, t1);
     t5 = (t0 + 8296);
     t6 = (t5 + 56U);

@@ -21,7 +21,7 @@
 #include <malloc.h>
 #define alloca _alloca
 #endif
-static const char *ng0 = "/home/ise/HDL/Crono_Basquete_Nexys/debounce.vhd";
+static const char *ng0 = "/home/ise/HDL/Crono_Basquete_Nexys/cron_basquete/debounce.vhd";
 extern char *IEEE_P_2592010699;
 
 unsigned char ieee_p_2592010699_sub_374109322130769762_503743352(char *, unsigned char );
