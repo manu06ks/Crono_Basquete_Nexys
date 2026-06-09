@@ -9,15 +9,15 @@ NET "ucf_SW_MIN[0]" LOC = K16; # Switch 2 Minutos
 NET "ucf_SW_SEG[1]" LOC = J16; # Switch 1 Segundos
 NET "ucf_SW_SEG[0]" LOC = N15; # Switch 0 Segundos
 
-NET "ucf_LD_MIN[3]" LOC = L14; # Led LD0 
-NET "ucf_LD_MIN[2]" LOC = L13; # Led LD1 
-NET "ucf_LD_MIN[1]" LOC = M14; # Led LD2 
-NET "ucf_LD_MIN[0]" LOC = L12; # Led LD3
+NET "ucf_LD_MIN[0]" LOC = L14; # Led LD0 
+NET "ucf_LD_MIN[1]" LOC = L13; # Led LD1 
+NET "ucf_LD_MIN[2]" LOC = M14; # Led LD2 
+NET "ucf_LD_MIN[3]" LOC = L12; # Led LD3
 
-NET "ucf_LD_QT[3]" LOC = N14; # Led LD4 
-NET "ucf_LD_QT[2]" LOC = M13; # Led LD5 
-NET "ucf_LD_QT[1]" LOC = P14; # Led LD6 
-NET "ucf_LD_QT[0]" LOC = R16; # Led LD7 
+NET "ucf_LD_QT[0]" LOC = N14; # Led LD4 
+NET "ucf_LD_QT[1]" LOC = M13; # Led LD5 
+NET "ucf_LD_QT[2]" LOC = P14; # Led LD6 
+NET "ucf_LD_QT[3]" LOC = R16; # Led LD7 
 
 NET "ucf_clock" LOC = T9;  # Pino de entrada do clock
 

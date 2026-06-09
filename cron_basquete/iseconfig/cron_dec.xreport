@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <report-views version="2.0" >
  <header>
-  <DateModified>2026-06-09T02:13:24</DateModified>
+  <DateModified>2026-06-09T13:20:46</DateModified>
   <ModuleName>cron_dec</ModuleName>
-  <SummaryTimeStamp>Unknown</SummaryTimeStamp>
-  <SavedFilePath>/home/ise/ise_projs/Crono_Basquete_Nexys/cron_basquete/iseconfig/cron_dec.xreport</SavedFilePath>
-  <ImplementationReportsDirectory>/home/ise/ise_projs/Crono_Basquete_Nexys/cron_basquete/</ImplementationReportsDirectory>
+  <SummaryTimeStamp>2026-06-09T12:53:59</SummaryTimeStamp>
+  <SavedFilePath>/home/ise/HDL/Crono_Basquete_Nexys/cron_basquete/iseconfig/cron_dec.xreport</SavedFilePath>
+  <ImplementationReportsDirectory>/home/ise/HDL/Crono_Basquete_Nexys/cron_basquete/</ImplementationReportsDirectory>
   <DateInitialized>2026-06-08T21:21:17</DateInitialized>
   <EnableMessageFiltering>false</EnableMessageFiltering>
  </header>
