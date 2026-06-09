@@ -9,7 +9,7 @@ Target Device  : xc3s200
 Target Package : ft256
 Target Speed   : -4
 Mapper Version : spartan3 -- $Revision: 1.55 $
-Mapped Date    : Mon Jun  8 21:33:01 2026
+Mapped Date    : Tue Jun  9 05:46:50 2026
 
 vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
 INFO:Security:54 - 'xc3s200' is a WebPack part.
@@ -33,14 +33,14 @@ Logic Utilization:
   Total Number Slice Registers:         188 out of   3,840    4%
     Number used as Flip Flops:          187
     Number used as Latches:               1
-  Number of 4 input LUTs:               219 out of   3,840    5%
+  Number of 4 input LUTs:               255 out of   3,840    6%
 Logic Distribution:
-  Number of occupied Slices:            204 out of   1,920   10%
-    Number of Slices containing only related logic:     204 out of     204 100%
-    Number of Slices containing unrelated logic:          0 out of     204   0%
+  Number of occupied Slices:            218 out of   1,920   11%
+    Number of Slices containing only related logic:     218 out of     218 100%
+    Number of Slices containing unrelated logic:          0 out of     218   0%
       *See NOTES below for an explanation of the effects of unrelated logic.
-  Total Number of 4 input LUTs:         369 out of   3,840    9%
-    Number used as logic:               219
+  Total Number of 4 input LUTs:         405 out of   3,840   10%
+    Number used as logic:               255
     Number used as a route-thru:        150
 
   The Slice Logic Distribution report is not meaningful if the design is
@@ -49,11 +49,11 @@ Logic Distribution:
   Number of bonded IOBs:                 33 out of     173   19%
   Number of BUFGMUXs:                     2 out of       8   25%
 
-Average Fanout of Non-Clock Nets:                3.00
+Average Fanout of Non-Clock Nets:                3.14
 
-Peak Memory Usage:  627 MB
-Total REAL time to MAP completion:  1 secs 
-Total CPU time to MAP completion:   1 secs 
+Peak Memory Usage:  629 MB
+Total REAL time to MAP completion:  5 secs 
+Total CPU time to MAP completion:   5 secs 
 
 NOTES:
 

@@ -1,29 +1,41 @@
-V3 18
+V3 23
 FL /home/ise/HDL/Crono_Basquete_Nexys/cron_basq.vhd 2026/06/08.21:09:19 P.20131013
-EN work/cronometro 1780954372 FL /home/ise/HDL/Crono_Basquete_Nexys/cron_basq.vhd \
+FL /home/ise/HDL/Crono_Basquete_Nexys/debounce.vhd 2026/05/12.17:22:35 P.20131013
+FL /home/ise/HDL/Crono_Basquete_Nexys/dspl_drv.vhd 2026/05/17.02:19:16 P.20131013
+FL /home/ise/HDL/Crono_Basquete_Nexys/rom.vhd 2026/05/14.20:30:00 P.20131013
+FL /home/ise/HDL/Crono_Basquete_Nexys/top_architecture.vhd 2026/06/08.21:32:47 P.20131013
+FL /home/ise/ise_projs/Crono_Basquete_Nexys/cron_basquete/cron_basq.vhd 2026/06/09.05:46:01 P.20131013
+EN work/cronometro 1780983967 \
+      FL /home/ise/ise_projs/Crono_Basquete_Nexys/cron_basquete/cron_basq.vhd \
       PB ieee/std_logic_1164 1381692176 PB ieee/STD_LOGIC_UNSIGNED 1381692179 \
       PB ieee/std_logic_arith 1381692177
-AR work/cronometro/cronometro 1780954373 \
-      FL /home/ise/HDL/Crono_Basquete_Nexys/cron_basq.vhd EN work/cronometro 1780954372
-FL /home/ise/HDL/Crono_Basquete_Nexys/debounce.vhd 2026/05/12.17:22:35 P.20131013
-EN work/Debounce 1780954370 FL /home/ise/HDL/Crono_Basquete_Nexys/debounce.vhd \
+AR work/cronometro/cronometro 1780983968 \
+      FL /home/ise/ise_projs/Crono_Basquete_Nexys/cron_basquete/cron_basq.vhd \
+      EN work/cronometro 1780983967
+FL /home/ise/ise_projs/Crono_Basquete_Nexys/cron_basquete/debounce.vhd 2026/06/09.02:12:58 P.20131013
+EN work/Debounce 1780983965 \
+      FL /home/ise/ise_projs/Crono_Basquete_Nexys/cron_basquete/debounce.vhd \
       PB ieee/std_logic_1164 1381692176 PB ieee/STD_LOGIC_UNSIGNED 1381692179
-AR work/Debounce/Debounce 1780954371 \
-      FL /home/ise/HDL/Crono_Basquete_Nexys/debounce.vhd EN work/Debounce 1780954370
-FL /home/ise/HDL/Crono_Basquete_Nexys/dspl_drv.vhd 2026/05/17.02:19:16 P.20131013
-EN work/dspl_drv 1780954374 FL /home/ise/HDL/Crono_Basquete_Nexys/dspl_drv.vhd \
+AR work/Debounce/Debounce 1780983966 \
+      FL /home/ise/ise_projs/Crono_Basquete_Nexys/cron_basquete/debounce.vhd \
+      EN work/Debounce 1780983965
+FL /home/ise/ise_projs/Crono_Basquete_Nexys/cron_basquete/dspl_drv.vhd 2026/06/09.02:12:58 P.20131013
+EN work/dspl_drv 1780983969 \
+      FL /home/ise/ise_projs/Crono_Basquete_Nexys/cron_basquete/dspl_drv.vhd \
       PB ieee/std_logic_1164 1381692176 PB ieee/STD_LOGIC_UNSIGNED 1381692179
-AR work/dspl_drv/dspl_drv 1780954375 \
-      FL /home/ise/HDL/Crono_Basquete_Nexys/dspl_drv.vhd EN work/dspl_drv 1780954374 \
-      CP with
-FL /home/ise/HDL/Crono_Basquete_Nexys/rom.vhd 2026/05/14.20:30:00 P.20131013
-PH work/rom 1780954369 FL /home/ise/HDL/Crono_Basquete_Nexys/rom.vhd \
+AR work/dspl_drv/dspl_drv 1780983970 \
+      FL /home/ise/ise_projs/Crono_Basquete_Nexys/cron_basquete/dspl_drv.vhd \
+      EN work/dspl_drv 1780983969 CP with
+FL /home/ise/ise_projs/Crono_Basquete_Nexys/cron_basquete/rom.vhd 2026/06/09.02:12:59 P.20131013
+PH work/rom 1780983964 \
+      FL /home/ise/ise_projs/Crono_Basquete_Nexys/cron_basquete/rom.vhd \
       PB ieee/std_logic_1164 1381692176
-FL /home/ise/HDL/Crono_Basquete_Nexys/top_architecture.vhd 2026/06/08.21:32:47 P.20131013
-EN work/cron_dec 1780954376 \
-      FL /home/ise/HDL/Crono_Basquete_Nexys/top_architecture.vhd \
+FL /home/ise/ise_projs/Crono_Basquete_Nexys/cron_basquete/top_architecture.vhd 2026/06/09.05:45:35 P.20131013
+EN work/cron_dec 1780983971 \
+      FL /home/ise/ise_projs/Crono_Basquete_Nexys/cron_basquete/top_architecture.vhd \
       PB ieee/std_logic_1164 1381692176 PB ieee/std_logic_arith 1381692177 \
-      PB ieee/STD_LOGIC_UNSIGNED 1381692179 PH work/rom 1780954369
-AR work/cron_dec/cron_dec 1780954377 \
-      FL /home/ise/HDL/Crono_Basquete_Nexys/top_architecture.vhd EN work/cron_dec 1780954376 \
-      CP work/Debounce CP work/cronometro CP work/dspl_drv
+      PB ieee/STD_LOGIC_UNSIGNED 1381692179 PH work/rom 1780983964
+AR work/cron_dec/cron_dec 1780983972 \
+      FL /home/ise/ise_projs/Crono_Basquete_Nexys/cron_basquete/top_architecture.vhd \
+      EN work/cron_dec 1780983971 CP work/Debounce CP work/cronometro \
+      CP work/dspl_drv

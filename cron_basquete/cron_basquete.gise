@@ -23,12 +23,17 @@
 
   <files xmlns="http://www.xilinx.com/XMLSchema">
     <file xil_pn:fileType="FILE_DIRECTORY" xil_pn:name="_ngo"/>
+    <file xil_pn:fileType="FILE_XMSGS" xil_pn:name="_xmsgs/bitgen.xmsgs"/>
     <file xil_pn:fileType="FILE_XMSGS" xil_pn:name="_xmsgs/map.xmsgs"/>
     <file xil_pn:fileType="FILE_XMSGS" xil_pn:name="_xmsgs/ngdbuild.xmsgs"/>
     <file xil_pn:fileType="FILE_XMSGS" xil_pn:name="_xmsgs/par.xmsgs"/>
+    <file xil_pn:fileType="FILE_XMSGS" xil_pn:name="_xmsgs/trce.xmsgs"/>
     <file xil_pn:fileType="FILE_XMSGS" xil_pn:name="_xmsgs/xst.xmsgs"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_BITGEN_REPORT" xil_pn:name="cron_dec.bgn" xil_pn:subbranch="FPGAConfiguration"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_BIT" xil_pn:name="cron_dec.bit" xil_pn:subbranch="FPGAConfiguration"/>
     <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_NGDBUILD_LOG" xil_pn:name="cron_dec.bld"/>
     <file xil_pn:fileType="FILE_CMD_LOG" xil_pn:name="cron_dec.cmd_log"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_BITGEN_DRC" xil_pn:name="cron_dec.drc" xil_pn:subbranch="FPGAConfiguration"/>
     <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_LSO" xil_pn:name="cron_dec.lso"/>
     <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_NCD" xil_pn:name="cron_dec.ncd" xil_pn:subbranch="Par"/>
     <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_NGC" xil_pn:name="cron_dec.ngc"/>
@@ -38,9 +43,13 @@
     <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_PAR_REPORT" xil_pn:name="cron_dec.par" xil_pn:subbranch="Par"/>
     <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_PCF" xil_pn:name="cron_dec.pcf" xil_pn:subbranch="Map"/>
     <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="cron_dec.prj"/>
+    <file xil_pn:fileType="FILE_TRCE_MISC" xil_pn:name="cron_dec.ptwx"/>
     <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_XST_STX" xil_pn:name="cron_dec.stx"/>
     <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_XST_REPORT" xil_pn:name="cron_dec.syr"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_TIMING_TXT_REPORT" xil_pn:name="cron_dec.twr" xil_pn:subbranch="Par"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_TIMING_XML_REPORT" xil_pn:name="cron_dec.twx" xil_pn:subbranch="Par"/>
     <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_UNROUTES" xil_pn:name="cron_dec.unroutes" xil_pn:subbranch="Par"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_BITGEN_REPORT" xil_pn:name="cron_dec.ut" xil_pn:subbranch="FPGAConfiguration"/>
     <file xil_pn:fileType="FILE_XPI" xil_pn:name="cron_dec.xpi"/>
     <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_XST" xil_pn:name="cron_dec.xst"/>
     <file xil_pn:fileType="FILE_NCD" xil_pn:name="cron_dec_guide.ncd" xil_pn:origination="imported"/>
@@ -68,6 +77,7 @@
     <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_ISIM_EXE" xil_pn:name="tb_cron_basq_isim_beh.exe"/>
     <file xil_pn:fileType="FILE_ISIM_MISC" xil_pn:name="tb_cron_basq_isim_beh.wdb"/>
     <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="tb_cron_basq_stx_beh.prj"/>
+    <file xil_pn:fileType="FILE_LOG" xil_pn:name="webtalk.log"/>
     <file xil_pn:fileType="FILE_FITTER_REPORT" xil_pn:name="webtalk_pn.xml"/>
     <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_INI" xil_pn:name="xilinxsim.ini"/>
     <file xil_pn:fileType="FILE_DIRECTORY" xil_pn:name="xlnx_auto_0_xdb"/>
@@ -82,6 +92,10 @@
     <transform xil_pn:end_ts="1780961510" xil_pn:in_ck="2718553826868390661" xil_pn:name="TRAN_copyAbstractToPostAbstractSimulation" xil_pn:start_ts="1780961510">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
+      <status xil_pn:value="OutOfDateForInputs"/>
+      <status xil_pn:value="OutOfDateForOutputs"/>
+      <status xil_pn:value="InputChanged"/>
+      <status xil_pn:value="OutputChanged"/>
       <outfile xil_pn:name="cron_basq.vhd"/>
       <outfile xil_pn:name="cron_tb.vhd"/>
       <outfile xil_pn:name="debounce.vhd"/>
@@ -104,6 +118,11 @@
     <transform xil_pn:end_ts="1780961510" xil_pn:in_ck="2718553826868390661" xil_pn:name="TRAN_copyPostAbstractToPreSimulation" xil_pn:start_ts="1780961510">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
+      <status xil_pn:value="OutOfDateForInputs"/>
+      <status xil_pn:value="OutOfDateForPredecessor"/>
+      <status xil_pn:value="OutOfDateForOutputs"/>
+      <status xil_pn:value="InputChanged"/>
+      <status xil_pn:value="OutputChanged"/>
       <outfile xil_pn:name="cron_basq.vhd"/>
       <outfile xil_pn:name="cron_tb.vhd"/>
       <outfile xil_pn:name="debounce.vhd"/>
@@ -114,65 +133,57 @@
     <transform xil_pn:end_ts="1780961513" xil_pn:in_ck="2718553826868390661" xil_pn:name="TRAN_ISimulateBehavioralModelRunFuse" xil_pn:prop_ck="-8391595666233409693" xil_pn:start_ts="1780961510">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
-      <status xil_pn:value="OutOfDateForOutputs"/>
-      <status xil_pn:value="OutputChanged"/>
-      <outfile xil_pn:name="fuse.log"/>
-      <outfile xil_pn:name="isim"/>
-      <outfile xil_pn:name="isim.log"/>
-      <outfile xil_pn:name="tb_cron_basq_beh.prj"/>
-      <outfile xil_pn:name="tb_cron_basq_isim_beh.exe"/>
-      <outfile xil_pn:name="xilinxsim.ini"/>
-    </transform>
-    <transform xil_pn:end_ts="1780961513" xil_pn:in_ck="-8267760753299913144" xil_pn:name="TRAN_ISimulateBehavioralModel" xil_pn:prop_ck="-2412293986915311312" xil_pn:start_ts="1780961513">
-      <status xil_pn:value="SuccessfullyRun"/>
-      <status xil_pn:value="ReadyToRun"/>
-      <outfile xil_pn:name="isim.cmd"/>
-      <outfile xil_pn:name="isim.log"/>
-      <outfile xil_pn:name="tb_cron_basq_isim_beh.wdb"/>
-    </transform>
-    <transform xil_pn:end_ts="1780954365" xil_pn:name="TRAN_copyInitialToXSTAbstractSynthesis" xil_pn:start_ts="1780954365">
-      <status xil_pn:value="SuccessfullyRun"/>
-      <status xil_pn:value="ReadyToRun"/>
-    </transform>
-    <transform xil_pn:end_ts="1780954365" xil_pn:name="TRAN_schematicsToHdl" xil_pn:prop_ck="-5404363909993845000" xil_pn:start_ts="1780954365">
-      <status xil_pn:value="SuccessfullyRun"/>
-      <status xil_pn:value="ReadyToRun"/>
-      <status xil_pn:value="OutOfDateForProperties"/>
-    </transform>
-    <transform xil_pn:end_ts="1780954365" xil_pn:name="TRAN_regenerateCores" xil_pn:prop_ck="-2052930956138736624" xil_pn:start_ts="1780954365">
-      <status xil_pn:value="SuccessfullyRun"/>
-      <status xil_pn:value="ReadyToRun"/>
-      <status xil_pn:value="OutOfDateForProperties"/>
-    </transform>
-    <transform xil_pn:end_ts="1780954365" xil_pn:name="TRAN_SubProjectAbstractToPreProxy" xil_pn:start_ts="1780954365">
-      <status xil_pn:value="SuccessfullyRun"/>
-      <status xil_pn:value="ReadyToRun"/>
-    </transform>
-    <transform xil_pn:end_ts="1780954365" xil_pn:name="TRAN_xawsTohdl" xil_pn:prop_ck="-3752122098744395712" xil_pn:start_ts="1780954365">
-      <status xil_pn:value="SuccessfullyRun"/>
-      <status xil_pn:value="ReadyToRun"/>
-      <status xil_pn:value="OutOfDateForProperties"/>
-    </transform>
-    <transform xil_pn:end_ts="1780954365" xil_pn:name="TRAN_SubProjectPreToStructuralProxy" xil_pn:prop_ck="1110319057727724918" xil_pn:start_ts="1780954365">
-      <status xil_pn:value="SuccessfullyRun"/>
-      <status xil_pn:value="ReadyToRun"/>
-      <status xil_pn:value="OutOfDateForPredecessor"/>
-    </transform>
-    <transform xil_pn:end_ts="1780954365" xil_pn:name="TRAN_platgen" xil_pn:prop_ck="148015815262471578" xil_pn:start_ts="1780954365">
-      <status xil_pn:value="SuccessfullyRun"/>
-      <status xil_pn:value="ReadyToRun"/>
-      <status xil_pn:value="OutOfDateForProperties"/>
-      <status xil_pn:value="OutOfDateForPredecessor"/>
-    </transform>
-    <transform xil_pn:end_ts="1780954374" xil_pn:in_ck="-9221042797398677179" xil_pn:name="TRANEXT_xstsynthesize_spartan3" xil_pn:prop_ck="8636764174502656430" xil_pn:start_ts="1780954365">
-      <status xil_pn:value="SuccessfullyRun"/>
-      <status xil_pn:value="WarningsGenerated"/>
-      <status xil_pn:value="ReadyToRun"/>
       <status xil_pn:value="OutOfDateForInputs"/>
       <status xil_pn:value="OutOfDateForProperties"/>
       <status xil_pn:value="OutOfDateForPredecessor"/>
       <status xil_pn:value="OutOfDateForOutputs"/>
       <status xil_pn:value="InputChanged"/>
+      <status xil_pn:value="OutputChanged"/>
+      <status xil_pn:value="OutputRemoved"/>
+      <outfile xil_pn:name="isim"/>
+      <outfile xil_pn:name="tb_cron_basq_isim_beh.exe"/>
+    </transform>
+    <transform xil_pn:end_ts="1780961513" xil_pn:in_ck="-8267760753299913144" xil_pn:name="TRAN_ISimulateBehavioralModel" xil_pn:prop_ck="-2412293986915311312" xil_pn:start_ts="1780961513">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <status xil_pn:value="OutOfDateForProperties"/>
+      <status xil_pn:value="OutOfDateForPredecessor"/>
+      <status xil_pn:value="OutOfDateForOutputs"/>
+      <status xil_pn:value="OutputRemoved"/>
+    </transform>
+    <transform xil_pn:end_ts="1780954365" xil_pn:name="TRAN_copyInitialToXSTAbstractSynthesis" xil_pn:start_ts="1780954365">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1780971274" xil_pn:name="TRAN_schematicsToHdl" xil_pn:prop_ck="-5404363909993845000" xil_pn:start_ts="1780971274">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1780971274" xil_pn:name="TRAN_regenerateCores" xil_pn:prop_ck="-2052930956138736624" xil_pn:start_ts="1780971274">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1780954365" xil_pn:name="TRAN_SubProjectAbstractToPreProxy" xil_pn:start_ts="1780954365">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1780971274" xil_pn:name="TRAN_xawsTohdl" xil_pn:prop_ck="-3752122098744395712" xil_pn:start_ts="1780971274">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1780954365" xil_pn:name="TRAN_SubProjectPreToStructuralProxy" xil_pn:prop_ck="1110319057727724918" xil_pn:start_ts="1780954365">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1780971274" xil_pn:name="TRAN_platgen" xil_pn:prop_ck="148015815262471578" xil_pn:start_ts="1780971274">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1780983988" xil_pn:in_ck="4930894396442043726" xil_pn:name="TRANEXT_xstsynthesize_spartan3" xil_pn:prop_ck="539120850847366650" xil_pn:start_ts="1780983957">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="WarningsGenerated"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <status xil_pn:value="OutOfDateForOutputs"/>
       <status xil_pn:value="OutputChanged"/>
       <outfile xil_pn:name="_xmsgs/xst.xmsgs"/>
       <outfile xil_pn:name="cron_dec.lso"/>
@@ -187,34 +198,25 @@
       <outfile xil_pn:name="webtalk_pn.xml"/>
       <outfile xil_pn:name="xst"/>
     </transform>
-    <transform xil_pn:end_ts="1780954374" xil_pn:in_ck="-1675767897304992865" xil_pn:name="TRAN_compileBCD2" xil_pn:prop_ck="7123813289634881653" xil_pn:start_ts="1780954374">
+    <transform xil_pn:end_ts="1780972853" xil_pn:in_ck="214720444498010772" xil_pn:name="TRAN_compileBCD2" xil_pn:prop_ck="7123813289634881653" xil_pn:start_ts="1780972853">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
-      <status xil_pn:value="OutOfDateForInputs"/>
-      <status xil_pn:value="OutOfDateForProperties"/>
-      <status xil_pn:value="OutOfDateForPredecessor"/>
-      <status xil_pn:value="InputChanged"/>
     </transform>
-    <transform xil_pn:end_ts="1780954379" xil_pn:in_ck="4532287616191692962" xil_pn:name="TRANEXT_ngdbuild_FPGA" xil_pn:prop_ck="3361858677077295608" xil_pn:start_ts="1780954374">
+    <transform xil_pn:end_ts="1780984006" xil_pn:in_ck="-8665476117506969001" xil_pn:name="TRANEXT_ngdbuild_FPGA" xil_pn:prop_ck="3361858677077295608" xil_pn:start_ts="1780983988">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
-      <status xil_pn:value="OutOfDateForInputs"/>
-      <status xil_pn:value="OutOfDateForProperties"/>
-      <status xil_pn:value="OutOfDateForPredecessor"/>
-      <status xil_pn:value="InputChanged"/>
       <outfile xil_pn:name="_ngo"/>
       <outfile xil_pn:name="_xmsgs/ngdbuild.xmsgs"/>
       <outfile xil_pn:name="cron_dec.bld"/>
       <outfile xil_pn:name="cron_dec.ngd"/>
       <outfile xil_pn:name="cron_dec_ngdbuild.xrpt"/>
     </transform>
-    <transform xil_pn:end_ts="1780954385" xil_pn:in_ck="4532287616191692963" xil_pn:name="TRANEXT_map_spartan3" xil_pn:prop_ck="-684010993939208968" xil_pn:start_ts="1780954379">
+    <transform xil_pn:end_ts="1780984017" xil_pn:in_ck="-114713557242404840" xil_pn:name="TRANEXT_map_spartan3" xil_pn:prop_ck="-684010993939208968" xil_pn:start_ts="1780984006">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="WarningsGenerated"/>
       <status xil_pn:value="ReadyToRun"/>
-      <status xil_pn:value="OutOfDateForInputs"/>
-      <status xil_pn:value="OutOfDateForPredecessor"/>
-      <status xil_pn:value="InputChanged"/>
+      <status xil_pn:value="OutOfDateForOutputs"/>
+      <status xil_pn:value="OutputChanged"/>
       <outfile xil_pn:name="_xmsgs/map.xmsgs"/>
       <outfile xil_pn:name="cron_dec.pcf"/>
       <outfile xil_pn:name="cron_dec_map.map"/>
@@ -225,22 +227,42 @@
       <outfile xil_pn:name="cron_dec_summary.xml"/>
       <outfile xil_pn:name="cron_dec_usage.xml"/>
     </transform>
-    <transform xil_pn:end_ts="1780954391" xil_pn:in_ck="-3439137438807856836" xil_pn:name="TRANEXT_par_spartan3" xil_pn:prop_ck="3333849164707216606" xil_pn:start_ts="1780954385">
-      <status xil_pn:value="FailedRun"/>
+    <transform xil_pn:end_ts="1780984049" xil_pn:in_ck="-1064281690414970639" xil_pn:name="TRANEXT_par_spartan3" xil_pn:prop_ck="3333849164707216606" xil_pn:start_ts="1780984017">
+      <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="WarningsGenerated"/>
       <status xil_pn:value="ReadyToRun"/>
-      <status xil_pn:value="OutOfDateForInputs"/>
-      <status xil_pn:value="OutOfDateForPredecessor"/>
-      <status xil_pn:value="InputChanged"/>
       <outfile xil_pn:name="_xmsgs/par.xmsgs"/>
       <outfile xil_pn:name="cron_dec.ncd"/>
       <outfile xil_pn:name="cron_dec.pad"/>
       <outfile xil_pn:name="cron_dec.par"/>
+      <outfile xil_pn:name="cron_dec.ptwx"/>
       <outfile xil_pn:name="cron_dec.unroutes"/>
       <outfile xil_pn:name="cron_dec.xpi"/>
       <outfile xil_pn:name="cron_dec_pad.csv"/>
       <outfile xil_pn:name="cron_dec_pad.txt"/>
       <outfile xil_pn:name="cron_dec_par.xrpt"/>
+    </transform>
+    <transform xil_pn:end_ts="1780984061" xil_pn:in_ck="5183579110866462208" xil_pn:name="TRANEXT_bitFile_spartan3" xil_pn:prop_ck="-2672950586390118423" xil_pn:start_ts="1780984049">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <outfile xil_pn:name="_xmsgs/bitgen.xmsgs"/>
+      <outfile xil_pn:name="cron_dec.bgn"/>
+      <outfile xil_pn:name="cron_dec.bit"/>
+      <outfile xil_pn:name="cron_dec.drc"/>
+      <outfile xil_pn:name="cron_dec.ut"/>
+      <outfile xil_pn:name="webtalk.log"/>
+      <outfile xil_pn:name="webtalk_pn.xml"/>
+    </transform>
+    <transform xil_pn:end_ts="1780984080" xil_pn:in_ck="5183579110866449354" xil_pn:name="TRAN_configureTargetDevice" xil_pn:prop_ck="-6745644827150672321" xil_pn:start_ts="1780984079">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1780984049" xil_pn:in_ck="-3563983015882225516" xil_pn:name="TRAN_postRouteTrce" xil_pn:prop_ck="445577401284416186" xil_pn:start_ts="1780984043">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <outfile xil_pn:name="_xmsgs/trce.xmsgs"/>
+      <outfile xil_pn:name="cron_dec.twr"/>
+      <outfile xil_pn:name="cron_dec.twx"/>
     </transform>
   </transforms>
 

@@ -41,3 +41,5 @@ NET "ucf_an[3]"	LOC = F12;	# anode 3
 NET "ucf_an[2]"	LOC = G13;	# anode 2
 NET "ucf_an[1]"	LOC = G12;	# anode 1
 NET "ucf_an[0]"	LOC = G14;	# anode 0
+
+NET "ucf_reset" CLOCK_DEDICATED_ROUTE = FALSE;
